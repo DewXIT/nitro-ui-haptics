@@ -1,0 +1,63 @@
+# nitro-ui-haptics
+
+[![npm](https://img.shields.io/npm/v/nitro-ui-haptics)](https://www.npmjs.com/package/nitro-ui-haptics)
+[![CI](https://github.com/DewXIT/nitro-ui-haptics/actions/workflows/ci.yml/badge.svg)](https://github.com/DewXIT/nitro-ui-haptics/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/nitro-ui-haptics)](LICENSE)
+
+Haptic feedback for [NitroUI](https://github.com/margelo/nitro-ui) apps on iOS and Android.
+
+## Install
+
+```sh
+bun add nitro-ui-haptics
+bun run nitro-ui prepare
+```
+
+Then rebuild the native app.
+
+## Use
+
+```tsx
+import { Haptics } from 'nitro-ui-haptics'
+
+Haptics.impact('medium')        // 'light' | 'medium' | 'heavy' | 'soft' | 'rigid'
+Haptics.notification('success') // 'success' | 'warning' | 'error'
+Haptics.selection()
+```
+
+## Platform behavior
+
+| Call | iOS | Android |
+| --- | --- | --- |
+| `impact('light' / 'soft')` | `UIImpactFeedbackGenerator` | `KEYBOARD_TAP` |
+| `impact('medium')` | `UIImpactFeedbackGenerator` | `VIRTUAL_KEY` |
+| `impact('heavy' / 'rigid')` | `UIImpactFeedbackGenerator` | `LONG_PRESS` |
+| `notification('success')` | `UINotificationFeedbackGenerator` | `CONFIRM` (API 30+), else `VIRTUAL_KEY` |
+| `notification('warning')` | `UINotificationFeedbackGenerator` | `LONG_PRESS` |
+| `notification('error')` | `UINotificationFeedbackGenerator` | `REJECT` (API 30+), else `LONG_PRESS` |
+| `selection()` | `UISelectionFeedbackGenerator` | `CLOCK_TICK` |
+
+On Android, feedback plays through the window's `performHapticFeedback`. It follows the user's touch-feedback setting and needs no `VIBRATE` permission. The iOS Simulator and most emulators play no haptics, so test on a device.
+
+## Platform status
+
+| Android | iOS |
+| --- | --- |
+| ✅ calls succeed; vibration needs a physical device | ⏳ sources not compiled yet; NitroUI needs Xcode 27 |
+
+## Compatibility
+
+- NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.
+- Not for React Native: React Native apps use `react-native-nitro-modules` 0.x, a different Nitro line.
+
+## Related
+
+More NitroUI modules from DewXIT: [`nitro-ui-clipboard`](https://github.com/DewXIT/nitro-ui-clipboard) · [`nitro-ui-share`](https://github.com/DewXIT/nitro-ui-share).
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/DewXIT/nitro-ui-haptics/blob/main/CONTRIBUTING.md). A test app that calls every API lives in [`example/`](https://github.com/DewXIT/nitro-ui-haptics/tree/main/example).
+
+## License
+
+[MIT](LICENSE) © DewXIT Marcin Falkowski

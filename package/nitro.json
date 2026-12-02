@@ -1,0 +1,23 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": [
+    "nitrouilibs",
+    "haptics"
+  ],
+  "apple": {
+    "moduleName": "NitroHaptics"
+  },
+  "android": {
+    "namespace": [
+      "nitrouilibs",
+      "haptics"
+    ],
+    "cxxLibName": "NitroHaptics"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}
