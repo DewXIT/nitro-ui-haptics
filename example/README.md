@@ -1,8 +1,8 @@
 # nitro-ui-haptics example
 
-A NitroUI app whose screen calls every `Haptics` API and prints the result. CI builds it for Android on every pull request.
+A NitroUI app that uses `Haptics` the way real apps do: a like button (`impact('light')`), a quantity stepper (`selection()`), checkout success and error (`notification`), and a drop zone (`impact('heavy')`). A toast shows each call.
 
-It installs the library with a `file:../package` dependency, which Bun copies at install time. After changing the library, run `bun run example:sync` from the repository root and rebuild.
+The library is installed from `../package`. After changing it, run `bun run example:sync` from the repository root and rebuild.
 
 ```sh
 bun install
@@ -10,11 +10,3 @@ bun run start                          # dev server; press a or i to build and o
 bun run android --device <adb-serial>
 DEVELOPER_DIR=/Applications/Xcode-27.app/Contents/Developer bun run ios --device <simulator-udid>
 ```
-
-## What to check
-
-| Button | Expected status line |
-| --- | --- |
-| each `impact(...)`, `notification(...)` and `selection()` button | the call name; a device also vibrates |
-
-After a Fast Refresh, NitroUI 0.2.1 can stop delivering taps. Relaunch the app if nothing reacts.

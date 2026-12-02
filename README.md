@@ -60,7 +60,7 @@ More NitroUI modules from DewXIT: [`nitro-ui-clipboard`](https://github.com/DewX
 
 ## Contributing
 
-Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/DewXIT/nitro-ui-haptics/blob/main/CONTRIBUTING.md). A test app that calls every API lives in [`example/`](https://github.com/DewXIT/nitro-ui-haptics/tree/main/example).
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/DewXIT/nitro-ui-haptics/blob/main/CONTRIBUTING.md). The [`example/`](https://github.com/DewXIT/nitro-ui-haptics/tree/main/example) app shows every API in a realistic screen.
 
 ## License
 
