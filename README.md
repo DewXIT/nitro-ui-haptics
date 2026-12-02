@@ -37,7 +37,7 @@ Haptics.selection()
 | `notification('error')` | `UINotificationFeedbackGenerator` | `REJECT` (API 30+), else `LONG_PRESS` |
 | `selection()` | `UISelectionFeedbackGenerator` | `CLOCK_TICK` |
 
-On Android, feedback plays through the window's `performHapticFeedback`. It follows the user's touch-feedback setting and needs no `VIBRATE` permission. The iOS Simulator and most emulators play no haptics, so test on a device.
+On Android, feedback plays through the window's `performHapticFeedback`. It follows the user's touch-feedback setting and needs no `VIBRATE` permission. Test haptics on a physical device.
 
 ## Compatibility
 
