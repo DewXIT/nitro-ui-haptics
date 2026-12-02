@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/DewXIT/nitro-ui-haptics/compare/v0.1.1...v0.1.2) (2026-12-02)
+
+
+### 📚 Documentation
+
+* refresh the README badges ([32f51fb](https://github.com/DewXIT/nitro-ui-haptics/commit/32f51fbe4af315d2b3108171ff3457bc5c568d04))
+
 ## [0.1.1](https://github.com/DewXIT/nitro-ui-haptics/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 
