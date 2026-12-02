@@ -39,12 +39,6 @@ Haptics.selection()
 
 On Android, feedback plays through the window's `performHapticFeedback`. It follows the user's touch-feedback setting and needs no `VIBRATE` permission. The iOS Simulator and most emulators play no haptics, so test on a device.
 
-## Platform status
-
-| Android | iOS |
-| --- | --- |
-| ✅ calls succeed; vibration needs a physical device | ⏳ sources not compiled yet; NitroUI needs Xcode 27 |
-
 ## Compatibility
 
 - NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.
