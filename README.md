@@ -1,8 +1,8 @@
 # nitro-ui-haptics
 
-[![npm](https://img.shields.io/npm/v/nitro-ui-haptics)](https://www.npmjs.com/package/nitro-ui-haptics)
+[![npm](https://img.shields.io/npm/v/nitro-ui-haptics?cacheSeconds=3600)](https://www.npmjs.com/package/nitro-ui-haptics)
 [![CI](https://github.com/DewXIT/nitro-ui-haptics/actions/workflows/ci.yml/badge.svg)](https://github.com/DewXIT/nitro-ui-haptics/actions/workflows/ci.yml)
-[![license](https://img.shields.io/npm/l/nitro-ui-haptics)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Haptic feedback for [NitroUI](https://github.com/margelo/nitro-ui) apps on iOS and Android.
 
