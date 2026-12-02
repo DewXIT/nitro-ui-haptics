@@ -42,7 +42,6 @@ On Android, feedback plays through the window's `performHapticFeedback`. It foll
 ## Compatibility
 
 - NitroUI SDK `0.2.x` with `nitro-core` `1.0.0-alpha` (Nitro v1, `bare` environment). `nitro-core` is a peer dependency, so the library follows the SDK version your app uses.
-- Not for React Native: React Native apps use `react-native-nitro-modules` 0.x, a different Nitro line.
 
 ## Related
 
