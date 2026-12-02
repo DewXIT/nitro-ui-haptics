@@ -1,6 +1,6 @@
 {
   "name": "nitro-ui-haptics",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Haptic feedback for NitroUI apps on iOS and Android: impact, notification and selection.",
   "keywords": [
     "nitro-ui",
