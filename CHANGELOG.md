@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/DewXIT/nitro-ui-haptics/compare/v0.1.0...v0.1.1) (2026-12-02)
+
+
+### 📚 Documentation
+
+* smoother demo recordings ([878d2c8](https://github.com/DewXIT/nitro-ui-haptics/commit/878d2c8a743bb2271ff133191d4c257aa3f59a6f))
+* tidy the Markdown files ([7ded76c](https://github.com/DewXIT/nitro-ui-haptics/commit/7ded76c8c46778d3293a31aa1f3ec433a4ed50f2))
+
 ## 0.1.0 (2026-12-02)
 
 
