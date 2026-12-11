@@ -157,7 +157,7 @@ export function App() {
 
       <View ref={toast} layout={{ position: 'absolute', bottom: 44, left: 16, right: 16, alignItems: 'center' }} style={{ opacity: 0 }}>
         <View layout={{ paddingVertical: 10, paddingHorizontal: 16 }} style={{ background: 0x1c1c1eff, cornerRadius: 20 }}>
-          <Text color={CARD} fontSize={15} fontWeight="medium">{call}</Text>
+          <Text layout={{ paddingRight: 1 }} color={CARD} fontSize={15} fontWeight="medium" numberOfLines={1} iosRenderer="core-text">{call}</Text>
         </View>
       </View>
     </View>
