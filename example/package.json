@@ -13,12 +13,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "nitro-ui-cli": "0.2.1",
-    "nitro-ui-core": "0.2.1",
-    "nitro-ui-glass": "0.2.1",
+    "nitro-ui-cli": "0.6.0",
+    "nitro-ui-core": "0.6.0",
+    "nitro-ui-glass": "0.6.0",
     "nitro-ui-haptics": "file:../package",
-    "nitro-ui-navigation": "0.2.1",
-    "nitro-ui-renderer": "0.2.1",
+    "nitro-ui-navigation": "0.6.0",
+    "nitro-ui-renderer": "0.6.0",
     "react": "19.3.0"
   },
   "devDependencies": {
