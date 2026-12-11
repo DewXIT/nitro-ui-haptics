@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/DewXIT/nitro-ui-haptics/compare/v0.1.1...v0.1.2) (2026-12-11)
+
+
+### 📚 Documentation
+
+* link DewXIT to dewxit.com ([e22995e](https://github.com/DewXIT/nitro-ui-haptics/commit/e22995edc0c7e81e29acf325a02553b18d81a156))
+
 ## [0.1.1](https://github.com/DewXIT/nitro-ui-haptics/compare/v0.1.0...v0.1.1) (2026-12-02)
 
 
